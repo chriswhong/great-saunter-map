@@ -113,22 +113,6 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -73.957162,
-                    40.760016
-                ]
-            },
-            "properties": {
-                "name": "Route Info",
-                "type": "route-info",
-                "description": "Follow the esplanade along the new East Midtown Greenway and over the pedestrian bridge."
-            },
-            "id": 9
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
                     -73.972784,
                     40.744472
                 ]
@@ -139,22 +123,6 @@
                 "description": "Left on 35th St. Carefully cross the service road under the FDR to the East River Esplanade, then go right."
             },
             "id": 10
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    -73.954156,
-                    40.766217
-                ]
-            },
-            "properties": {
-                "name": "Route Info",
-                "type": "route-info",
-                "description": "Left on 71st St. to the pedestrian bridge and back to the walkway"
-            },
-            "id": 11
         },
         {
             "type": "Feature",
@@ -458,22 +426,6 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -73.949488,
-                    40.770031
-                ]
-            },
-            "properties": {
-                "name": "Route Info",
-                "type": "route-info",
-                "description": "Left on Cherokee Place, right on 76th St., left on York Ave to 71st St."
-            },
-            "id": 30
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
                     -73.921516,
                     40.870555
                 ]
@@ -526,7 +478,7 @@
             "properties": {
                 "name": "Route Info",
                 "type": "route-info",
-                "description": "Go south on John Finley Walk, follow the ramp down at 81st St., exit the walkway via the 78th St. Pedestrian Bridge."
+                "description": "Go south on John Finley Walk, follow the ramp down at 81st St., exit the esplanade via the 54th St. Pedestrian Bridge."
             }
         },
         {
